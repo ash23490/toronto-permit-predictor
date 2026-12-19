@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Testing cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+
+# Raw dataset
+data/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
